@@ -1,0 +1,39 @@
+div{
+ height: 100px;
+ width:100px;
+ background-color: salmon;
+ border:2px solid black;
+ display:inline-block;
+}
+#box1{
+ position:relative;
+ top:50px;
+ right:6px;
+ height: 200px;
+ width: 200px;
+ background-image: url("Screenshot (6).png");
+background-size: contain;
+}
+#box2{
+ position:relative;
+ top:25px;
+ left:20px;
+ background-color: lightgreen;
+ z-index: 2;
+}
+#box3{
+ position:sticky;
+ top:0px;
+ background-color: lightpink;
+ 
+}
+#box4{
+ background-color: olive;
+ position:fixed;
+ top:0px;
+ 
+}
+body{
+ background-image: url(88.jpg);
+ background-size: cover;
+}

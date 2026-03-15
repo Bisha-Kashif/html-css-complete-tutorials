@@ -1,0 +1,31 @@
+div{
+ height: 100px;
+ width:100px;
+ background-color: blueviolet;
+
+ 
+ position:absolute;
+ top:200px;
+ left:150px;
+ animation-name: colorAnimate;
+ animation-duration: 3s;
+ animation-timing-function: ease-in;
+ animation-delay: 1s;
+ animation-iteration-count: 5;
+ animation-direction: reverse;
+}
+/*eyframes colorAnimate{
+ from {background-color: blueviolet;}
+ to {background-color: red;}
+}*/
+@keyframes colorAnimate{
+ from {left:0px;background-color:blue}
+ to {left:200px ;background-color: violet;}
+}
+div:hover{
+ 
+}
+/* pseudo means to click on than something happen*/
+div:active{
+ background-color: yellow;
+}

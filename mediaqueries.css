@@ -1,0 +1,16 @@
+div{
+ height:50px;
+ width:50px;
+ background-color: blueviolet;
+}
+@media (width:600px){
+ div{
+  background-color: aqua;
+ }
+}
+@media(min-width:600px)and (max-width:800px){
+ div{
+  background-color: brown;
+ }
+}
+/* if device small , small font siize open if device greater greater fontsize used for that we use media queries )*/

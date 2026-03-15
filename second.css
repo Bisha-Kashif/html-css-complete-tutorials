@@ -1,0 +1,36 @@
+ul{
+ color:burlywood
+}
+.myclass{
+ color:chartreuse
+}
+table,ol{
+ color:cornsilk;
+ background-color: brown;
+}
+p{
+ text-align:right;
+}
+h2{
+ text-align: center;
+ text-decoration:blue wavy;
+ text-decoration:overline ;
+}
+#h1{
+ font-weight: bolder;
+}
+#h2{
+ font-weight: lighter;
+}
+#h3{
+ font-weight: normal;
+}
+#h4{
+ font-weight: 700;
+}
+#three{
+ font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h1{
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

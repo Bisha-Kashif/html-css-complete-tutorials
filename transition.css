@@ -1,0 +1,31 @@
+div{
+ height: 100px;
+ width:100px;
+ background-color: blueviolet;
+ transition-property: all;
+ transition-duration: 2s;
+ transition-timing-function: steps(3);
+ transform:translateX(200px);
+ /*ansform: rotate(45deg);*/
+ rotate: z 90deg;
+ position:absolute;
+ top:200px;
+ left:150px;
+ transform:scale(3);
+ /* tranform:scal(width,height)*/
+ transform:scaleX(2);
+}
+div:hover{
+ background-color: red;
+ font-size: 20px;
+ transform:translateX(200px);
+ /*ansform: skew(90deg);*/
+}
+/* pseudo means to click on than something happen*/
+div:active{
+ background-color: yellow;
+}
+/*prperty,duration, timing, delay*/
+/*css tranform:2d , 3d tranformation , rotation */
+/* scale - size of element increase or decrease */
+/*translate - move element from one place to another */
